@@ -1,4 +1,4 @@
-# Zamanlayııcı
+# Zamanlayıcı
 
 # CPU Süreç Zamanlayıcı Simülasyonu
 
@@ -10,11 +10,8 @@ Aynı süreç listesi sırayla üç algoritmayla çalıştırılır ve sonunda s
 - **SJF** (Shortest Job First, kesintisiz)
 - **Round Robin** (tur tabanlı, zaman dilimli)
 
-## Grup Üyeleri
 
-- Üye 1 — sorumlu olduğu bölüm
-- Üye 2 — sorumlu olduğu bölüm
-- Üye 3 — sorumlu olduğu bölüm
+
 
 ## Kısıtlar
 
